@@ -41,7 +41,7 @@ Adds an image to the document. If `imageSize` is `null`, the image is applied at
 
 Returns true if successful.
 
-[b]NOTE:[/b] Fonts and images must have their export types set to KEEP. To change file export types, click on the file in the FileSystem dock, click the Import tab (usually next to the Scene tab), click the dropdown below "Import As:" and select "Keep File (exported as is)"
+**NOTE:** Fonts and images must have their export types set to KEEP. To change file export types, click on the file in the FileSystem dock, click the Import tab (usually next to the Scene tab), click the dropdown below "Import As:" and select "Keep File (exported as is)"
 
 
 ### PDF.newFont( fontName : String, fontPath : String ) -> bool
@@ -49,7 +49,7 @@ Embeds a given font into the document. Must include the absolute path to the fon
 
 Embedding a system font is not necessary if the document is going to be exported from the system where the system font resides. Instead, you can just set the font face in `PDF.newLabel` using its `font` parameter.
 
-[b]NOTE:[/b] Fonts and images must have their export types set to KEEP. To change file export types, click on the file in the FileSystem dock, click the Import tab (usually next to the Scene tab), click the dropdown below "Import As:" and select "Keep File (exported as is)"
+**NOTE:** Fonts and images must have their export types set to KEEP. To change file export types, click on the file in the FileSystem dock, click the Import tab (usually next to the Scene tab), click the dropdown below "Import As:" and select "Keep File (exported as is)"
 
 
 ### export( path : String ) -> bool
