@@ -13,7 +13,7 @@ Labels will not accept any formatting beyond setting the size and font face. The
 
 
 ## PDFormBase
-Base for the [b]PDForm[/b]s. Requires at least one `PDFormPage` as a child, and only takes `PDFormPage` nodes as its immediate children. This is the framework that is required for all [b]PDForm[/b]s. You should not have `PDFormBase` as the child of any other [b]PDForm[/b] node.
+Base for the **PDForm**s. Requires at least one `PDFormPage` as a child, and only takes `PDFormPage` nodes as its immediate children. This is the framework that is required for all **PDForm**s. You should not have `PDFormBase` as the child of any other **PDForm** node.
 
 With the first `PDFormPage` added, this is the equivalent of `PDF.newPDF`.
 
